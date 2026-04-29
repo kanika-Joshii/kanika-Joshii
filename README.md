@@ -1,5 +1,5 @@
 # 💫 About Me:
-Building end to end data projects using python, SQL & Power BI. Just finished 3 major analysis projects.<br>Data Cleaning projects , dashboard design where i can use tools like SQL, Excel and Power BI to turn raw data into insights.<br>Advanced SQL techniques like window functions & CTE.<br>Advanced SQL, Machine Learning with scikit learn and Data Visualization.<br>Python, Pandas, Excel pivot tables, Dashboards.
+Building end to end data projects using python, SQL & Power BI. Just finished 3 major analysis projects.<br>Data Cleaning projects , dashboard design where i can use tools like SQL, Excel and Power BI to turn raw data into insights.<br>Advanced SQL, Machine Learning with scikit learn and Data Visualization.<br>Python, Pandas, Excel pivot tables, Dashboards.
 
 
 ## 🌐 Socials:
